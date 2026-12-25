@@ -1,44 +1,82 @@
-Linnia Smart Contracts
----
-> :warning: WIP
+# linnia-smart-contracts
 
-Smart Contracts for Linnia MVP
+> Purpose: NOT DOCUMENTED in package.json. Add a one-line description.
 
-[More about the MVP](./docs/mvp.md)
+> Generated from the repository code on 2026-12-24. Facts only; items marked NOT DOCUMENTED / NOT RUN were not found or not executed.
 
-# Overview
-## Linnia Roles
-A contract that keeps a registry of user roles. Patients can self register while providers are added by the contract admin.
+## At a glance
 
-- Patients
-  - Owners of medical data
-- Providers
-  - Attestators of medical data
-  - Every provider has a provenance score
+| Item | Status |
+|---|---|
+| Pages found | 0 |
+| API routes found | 0 |
+| Database | detected () |
+| Local AI (Ollama) referenced in code | no |
+| Tests present | yes |
+| CI workflow | no |
+| Dockerfile | no |
+| Lockfile | yes |
+| Install + build (this audit) | INSTALL OK, no build script |
+| Tailwind in dependencies | no |
 
-## Linnia Records
-A contract that keeps a registry of metadata of uploaded medical records, as well as the IRIS score of those records. The metadata makes records easily searchable.
+## Technology stack
 
-- Patients can
-  - Upload metadata related to their medical data
-- Providers can
-  - Add attestations to medical data
+- **babel-polyfill** ^6.26.0: NOT DOCUMENTED
+- **babel-preset-es2015** ^6.24.1: NOT DOCUMENTED
+- **babel-preset-stage-2** ^6.24.1: NOT DOCUMENTED
+- **babel-preset-stage-3** ^6.24.1: NOT DOCUMENTED
+- **babel-register** ^6.26.0: NOT DOCUMENTED
+- **bs58** ^4.0.1: NOT DOCUMENTED
+- **ethereumjs-util** ^5.1.3: NOT DOCUMENTED
+- **ganache-cli** ^6.0.3: NOT DOCUMENTED
+- **multihashes** ^0.4.13: NOT DOCUMENTED
+- **solidity-coverage** ^0.4.9: NOT DOCUMENTED
+- **solium** ^1.1.3: NOT DOCUMENTED
+- **truffle** ^4.0.6: NOT DOCUMENTED
+- **zeppelin-solidity** 1.6.0: NOT DOCUMENTED
 
-## Linnia Permissions
-A contract that keeps a registry of permissions. Permissions include who can view what data, and where the permissioned copy is stored on IPFS.
+Full table with runtime, CI and schema: [docs/TECH_STACK.md](docs/TECH_STACK.md).
 
-# Deploying
+## Architecture
+
+Context and container views: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md). Role views (solution, enterprise, security, GRC, strategy): [docs/architecture/](docs/architecture/).
+
+### Request flow
+
+```mermaid
+flowchart LR
+  B[Browser] --> P[Next.js page] --> R[API route] --> D[(Database)]
 ```
-truffle migrate
+
+More: [docs/FLOWCHARTS.md](docs/FLOWCHARTS.md) and [docs/SEQUENCE_DIAGRAMS.md](docs/SEQUENCE_DIAGRAMS.md).
+
+## Run it
+
+```bash
+npm ci
+npm run start   # npm run start:testrpc
+npm run test   # truffle test
 ```
 
-# Testing
-To run tests with coverage
-```
-npm run coverage
-```
+Default URL: http://localhost:7545
 
-To run tests without coverage
-- First start testrpc with `npm start`
-  - Alternatively you can run Ganache GUI at port 7545 with network id 5777
-- Run `npm test`
+## Configuration
+
+No environment variables found in code.
+
+
+## Pages
+
+
+## API routes
+
+None found.
+
+## Known gaps
+
+- No CI workflow.
+- Security review, load test and accessibility audit: NOT RUN.
+
+## License
+
+Private repository. No licence granted.
